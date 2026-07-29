@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — Bangkok Foods QuickBooks Connector</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .meta { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+  code { background: #f2f4f7; padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.9em; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e2e2e2; color: #666; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="meta">Bangkok Foods QuickBooks Online Connector &middot; Effective 29 July 2026</p>
+
+<p>This privacy policy describes how the Bangkok Foods QuickBooks Online Connector (the &ldquo;Application&rdquo;) handles data. The Application is a private, internal integration built and operated by <strong>BMB Foodservice</strong> (&ldquo;we,&rdquo; &ldquo;us&rdquo;) for its own use. It is not offered to, distributed to, or made available to the general public.</p>
+
+<h2>1. Scope</h2>
+<p>The Application connects our own QuickBooks Online company to internal tooling so that authorized staff can read and record accounting information (customers, vendors, products and services, invoices, estimates, bills, expenses, sales-tax data, and financial reports) through Intuit&rsquo;s official Accounting API. Because the Application serves only our own organization, the only &ldquo;user&rdquo; and data subject is our own company.</p>
+
+<h2>2. Information We Access</h2>
+<p>The Application accesses QuickBooks Online data belonging to our company via the Intuit API, on demand, only when an authorized staff member issues a request. This may include company, customer, vendor, transaction, tax, and financial-report data held in our QuickBooks Online account.</p>
+
+<h2>3. Information We Store</h2>
+<ul>
+  <li><strong>OAuth tokens.</strong> Access and refresh tokens issued by Intuit are stored locally on the machine running the Application (in a <code>tokens.json</code> file that is excluded from version control) solely to maintain the authorized connection. Tokens are refreshed and rotated automatically and are never shared.</li>
+  <li><strong>Error logs.</strong> When an API call fails, the Application records the request method, path, HTTP status, Intuit transaction id (<code>intuit_tid</code>), and Intuit&rsquo;s error message in a local log file for troubleshooting. These logs do not contain credentials or tokens.</li>
+  <li>The Application does <strong>not</strong> maintain a separate database of your QuickBooks data; accounting data is retrieved from Intuit at request time and is not retained beyond the immediate response.</li>
+</ul>
+
+<h2>4. Use of Generative AI</h2>
+<p>The Application lets authorized staff make requests in natural language. To interpret those requests and format responses, request content is processed transiently by Anthropic&rsquo;s Claude via the Anthropic API. This data is used only to fulfill the request; it is not used to train any model and is not retained by the AI provider for that purpose.</p>
+
+<h2>5. Data Sharing</h2>
+<p>We do not sell, rent, or share QuickBooks Online data with third parties. Data is used solely by our own organization for internal accounting and operational purposes. We do not disclose it to any party other than the company that owns it, except as required by law.</p>
+
+<h2>6. Security</h2>
+<p>All communication with Intuit occurs over HTTPS. API credentials (client ID and secret) are stored in a local environment file that is excluded from version control and never embedded in distributed code or exposed in a browser. Access to the Application is limited to authorized staff and is gated by Intuit&rsquo;s OAuth sign-in.</p>
+
+<h2>7. Data Retention &amp; Revocation</h2>
+<p>OAuth tokens persist only until the connection is revoked or expires. The connection can be revoked at any time from within QuickBooks Online (Apps &rarr; Connected apps), after which the Application can no longer access our data.</p>
+
+<h2>8. Changes</h2>
+<p>We may update this policy from time to time. Material changes will be reflected on this page with a revised effective date.</p>
+
+<h2>9. Contact</h2>
+<p>Questions about this policy can be directed to <a href="mailto:eric@bangkokfoods.com">eric@bangkokfoods.com</a>.</p>
+
+<footer>&copy; 2026 BMB Foodservice. This Application is a private internal tool and is not publicly distributed.</footer>
+</body>
+</html>
